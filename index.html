@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f4f7fa">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; connect-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./favicon.png">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <title>肌骨图谱 · 触控版</title>
+  <script type="module" crossorigin src="./assets/index-C2ahrT7Q.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CX2v6Fg-.css">
+</head>
+<body>
+<main id="gate">
+ <div class="gate-inner">
+  <div class="brand"><img src="./app_icon.svg" alt="" width="78" height="78"><div><h1>肌骨图谱</h1><span>MSKM　/　3D ATLAS</span></div></div>
+  <form id="unlock" class="glass">
+   <div class="overline"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 1 1 8 0v3"/></svg> 设备授权</div>
+   <h2>开启 3 天体验</h2>
+   <p>将设备码发给邀请人，收到激活码后输入或粘贴。体验从签发时开始计时。</p>
+   <label for="device">本机设备码（8 位数字）</label>
+   <div class="midrow"><output id="device">正在识别…</output><button type="button" id="copyId" disabled>复制</button></div>
+   <label for="token">输入 10 位激活数字</label>
+   <input id="token" type="text" inputmode="numeric" pattern="[0-9\s\-]*" autocomplete="one-time-code" maxlength="13" enterkeyhint="go" placeholder="XXXXX-XXXXX" aria-describedby="notice" disabled required>
+   <div id="notice" role="status"></div>
+   <button class="primary" id="enter" disabled>立即解锁</button>
+  </form>
+  <div class="privacy">标准中立模型　·　仅在本机处理</div>
+ </div>
+</main>
+<div id="app" hidden></div>
+</body></html>
